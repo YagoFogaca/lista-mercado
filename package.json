@@ -1,0 +1,27 @@
+{
+  "name": "lista-mercado",
+  "version": "1.0.0",
+  "description": "Sua lista de mercado online",
+  "homepage": "https://github.com/YagoFogaca/lista-mercado#readme",
+  "bugs": {
+    "url": "https://github.com/YagoFogaca/lista-mercado/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YagoFogaca/lista-mercado.git"
+  },
+  "license": "ISC",
+  "author": "Yago Fogaça",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index",
+    "dev": "nodemon index"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
